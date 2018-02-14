@@ -39,7 +39,8 @@ MY_CUSTOM_PATH/.../CinemaExpandido/MD0537-CinemaExpandidoWeb/grupo/adrian_santua
 
 ### Acompleta el ejercicio visto en clase con lo siguiente:
 
-1. Utiliza la posición del mouse para modificar el tamaño del *grano* en el video.
+1. ¿Tu video es muy grande?: Usa tu *software* favorito para cambiarlo de tamaño y hacerlo más pequeño.
+2. Crea un **filtro** para tu video como el visto en clase.
 
 ### Sube tu primer trabajo
 
