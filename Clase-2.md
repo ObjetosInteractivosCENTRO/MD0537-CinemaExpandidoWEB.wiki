@@ -69,3 +69,32 @@ Aquí esta lo que yo llamo el *CANVAS*. (CANVAS, Imagen, Video o cualquier cosa 
 
 Esencialmente es un grid de pixeles.
 
+### Para arreglar el HTML y sea responsive:
+
+````
+  <style>
+    body {
+      padding: 0;
+      margin: 0;
+    }
+    
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+    
+    #content {
+      position: relative;
+      z-index: 2;
+    }
+    
+    html {
+      overflow: hidden;
+    }
+  </style>
+  <meta name="viewport" content="user-scalable=no,initial-scale=1,maximum-scale=1,minimum-scale=1,width=device-width">
+
+
+```
