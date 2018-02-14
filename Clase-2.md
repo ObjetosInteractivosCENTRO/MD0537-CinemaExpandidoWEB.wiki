@@ -69,6 +69,28 @@ Aquí esta lo que yo llamo el *CANVAS*. (CANVAS, Imagen, Video o cualquier cosa 
 
 Esencialmente es un grid de pixeles.
 
+### Header
+
+```
+/*
+ *
+ * HEADER
+ * TITULO (FECHA)
+ * NOMBRE
+ * 
+ *
+ * URL
+ */
+
+
+/*
+ *****************************************
+ *****************************************
+ * VARIABLES
+ *****************************************
+ *****************************************
+ */
+```
 ### Para arreglar el HTML y sea responsive:
 
 ```
