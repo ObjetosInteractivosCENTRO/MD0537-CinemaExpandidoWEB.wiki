@@ -71,7 +71,7 @@ Esencialmente es un grid de pixeles.
 
 ### Para arreglar el HTML y sea responsive:
 
-````
+```
   <style>
     body {
       padding: 0;
