@@ -4,6 +4,11 @@
 
 ### Puntillismo con pixeles.
 
+![jatte](https://www.metmuseum.org/toah/images/hb/hb_51.112.6.jpg)
+
+A Sunday on La Grande Jatte, Georges Seura.
+
+
 Para la clase, descarguen el siguiente video:
 
 *Click derecho > Salvar como...*
