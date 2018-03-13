@@ -4,6 +4,8 @@
 ## Tareas
 * Tarea 1 
   - [Ingresar al repositorio *Github* y subir tu primer trabajo](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Tarea-1) (Deadline: **20 Febrero 2018**)
+* Tarea 2 
+  - [Puntillismo con tu video](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Tarea-2) (Deadline: **20 Marzo 2018**)
 
 ## Trabajos Parciales
 * Aún no tenemos : (
