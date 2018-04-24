@@ -2,7 +2,7 @@
 ## Trabajando con datos
 24 de Abril de 2018.
 
-Ejemplos:
+*Ejemplos:*
 
 [Wind Map](http://hint.fm/wind/)
 
@@ -11,6 +11,10 @@ Ejemplos:
 [Good Morning](https://vimeo.com/6238511)
 
 
-¿De dónde puedo sacar archivos JSON?
+*¿De dónde puedo sacar archivos JSON?*
 
 [Corpora](https://github.com/dariusk/corpora)
+
+*Ejemplo de API*
+
+[People in space](http://open-notify.org/Open-Notify-API/People-In-Space/)
