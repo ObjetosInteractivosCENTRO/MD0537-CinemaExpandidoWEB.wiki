@@ -1,5 +1,5 @@
 
-## Clase 2
+## Clase 3
 12 de Marzo de 2018.
 
 ### Puntillismo con pixeles.
