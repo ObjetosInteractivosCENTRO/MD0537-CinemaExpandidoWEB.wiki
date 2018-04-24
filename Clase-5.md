@@ -19,4 +19,4 @@
 
 [People in space](http://open-notify.org/Open-Notify-API/People-In-Space/)
 
-[The movie data base](https://developers.themoviedb.org/)
+[The movie data base](https://www.themoviedb.org/)
