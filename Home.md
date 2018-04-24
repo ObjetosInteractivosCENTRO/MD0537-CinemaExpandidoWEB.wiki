@@ -2,6 +2,7 @@
 * [Clase 2](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Clase-2)
 * [Clase 3](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Clase-3)
 * [Clase 4](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Clase-4)
+* [Clase 5](https://github.com/ObjetosInteractivosCENTRO/MD0537-CinemaExpandidoWeb/wiki/Clase-5)
 
 
 
