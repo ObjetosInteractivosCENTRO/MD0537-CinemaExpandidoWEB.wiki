@@ -20,3 +20,11 @@
 [People in space](http://open-notify.org/Open-Notify-API/People-In-Space/)
 
 [The movie data base](https://www.themoviedb.org/)
+
+*Buscar datos de un actor:*
+```
+var api = "http://api.themoviedb.org/3/search/person?";
+var actorValue = "tom hanks";
+var apiKey = "api_key=[KEY]";
+var url = api + apiKey + "&query=" + actorValue;
+```
