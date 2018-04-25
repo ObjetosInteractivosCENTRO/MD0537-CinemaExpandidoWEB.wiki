@@ -28,3 +28,14 @@ var actorValue = "tom hanks";
 var apiKey = "api_key=[KEY]";
 var url = api + apiKey + "&query=" + actorValue;
 ```
+*Buscar datos de una película:*
+```
+var api = "https://api.themoviedb.org/3/search/movie?";
+var movieValue = "%27club%20de%20la%20pelea%27";
+var apiKey = "api_key=[KEY]"
+var url = api + apiKey + "&query=" + movieValue;
+```
+*Descargar una imagen del API:*
+```
+var urlImage = "https://image.tmdb.org/t/p/w300" + IMAGE_PATH;
+```
