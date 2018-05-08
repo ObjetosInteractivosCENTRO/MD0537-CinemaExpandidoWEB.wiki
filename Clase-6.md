@@ -15,4 +15,6 @@
 
 *Modelo 3D:*
 
+[OBJ](http://adriansantuario.com/downloads/Objetos3D.zip)
+
 
