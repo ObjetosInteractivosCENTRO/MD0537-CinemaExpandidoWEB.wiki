@@ -8,15 +8,15 @@
 
 [Template 3D](http://adriansantuario.com/downloads/Template3D.zip)
 
-*Librería:*
-
-[Three.js](https://threejs.org/)
-
 
 *Modelo 3D:*
 
 [OBJ](http://adriansantuario.com/downloads/Objetos3D.zip)
 
+
+*DAT GUI:*
+
+[dat-gui.js](http://workshop.chromeexperiments.com/examples/gui/#1--Basic-Usage)
 
 
 
